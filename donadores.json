@@ -1255,7 +1255,7 @@
   },
   {
     "username": "DEMI123456790",
-    "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png",
+    "avatar": "https://ui-avatars.com/api/?name=DEMI123456790&background=random&color=fff",
     "total_donated": 100,
     "bits": 0,
     "subs": {
@@ -1762,6 +1762,17 @@
   {
     "username": "jeancarlo1111111",
     "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png",
+    "total_donated": 100,
+    "bits": 0,
+    "subs": {
+      "meses": 1,
+      "regaladas": 0,
+      "equivalentes": 1
+    }
+  },
+  {
+    "username": "ASTRAL_demi123456790",
+    "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png",
     "total_donated": 100,
     "bits": 0,
     "subs": {
