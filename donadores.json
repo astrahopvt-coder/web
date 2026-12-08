@@ -264,6 +264,17 @@
     }
   },
   {
+    "username": "Cynet_StarDragon",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f53322c7-1101-4843-8a0a-4835fdf301c7-profile_image-300x300.jpeg",
+    "total_donated": 349,
+    "bits": 149,
+    "subs": {
+      "meses": 2,
+      "regaladas": 0,
+      "equivalentes": 2
+    }
+  },
+  {
     "username": "Sparda_Eliz",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5e2e1064-9821-4d0b-98da-ea6050095c68-profile_image-300x300.png",
     "total_donated": 300,
@@ -404,17 +415,6 @@
       "meses": 0,
       "regaladas": 0,
       "equivalentes": 0
-    }
-  },
-  {
-    "username": "Cynet_StarDragon",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f53322c7-1101-4843-8a0a-4835fdf301c7-profile_image-300x300.jpeg",
-    "total_donated": 249,
-    "bits": 149,
-    "subs": {
-      "meses": 1,
-      "regaladas": 0,
-      "equivalentes": 1
     }
   },
   {
@@ -638,17 +638,6 @@
     }
   },
   {
-    "username": "antaria_esc",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/acbf498d-1b99-4c68-b506-1fa614416eb4-profile_image-300x300.jpeg",
-    "total_donated": 109,
-    "bits": 9,
-    "subs": {
-      "meses": 1,
-      "regaladas": 0,
-      "equivalentes": 1
-    }
-  },
-  {
     "username": "principe_kodiakfox",
     "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/cdd517fe-def4-11e9-948e-784f43822e80-profile_image-300x300.png",
     "total_donated": 105,
@@ -805,6 +794,17 @@
   {
     "username": "jose_dragon443",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9eb74a83-94f3-4642-87e6-a2006cf4f92d-profile_image-300x300.jpeg",
+    "total_donated": 100,
+    "bits": 0,
+    "subs": {
+      "meses": 1,
+      "regaladas": 0,
+      "equivalentes": 1
+    }
+  },
+  {
+    "username": "antaria_esc",
+    "avatar": "https://ui-avatars.com/api/?name=antaria_esc&background=random&color=fff",
     "total_donated": 100,
     "bits": 0,
     "subs": {
@@ -1464,7 +1464,7 @@
   },
   {
     "username": "shirowa_vt",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e192a963-bece-4851-a7f7-4f2557dae29b-profile_image-300x300.jpeg",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/295e8fda-47da-4b23-8b22-3b2ddabe39f4-profile_image-300x300.jpeg",
     "total_donated": 100,
     "bits": 0,
     "subs": {
@@ -2180,6 +2180,17 @@
   {
     "username": "chupakabras98",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b37dcdd6-ad93-416f-b73a-d3759a3840b9-profile_image-300x300.jpeg",
+    "total_donated": 9,
+    "bits": 9,
+    "subs": {
+      "meses": 0,
+      "regaladas": 0,
+      "equivalentes": 0
+    }
+  },
+  {
+    "username": "xz_scorpio",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/acbf498d-1b99-4c68-b506-1fa614416eb4-profile_image-300x300.jpeg",
     "total_donated": 9,
     "bits": 9,
     "subs": {
