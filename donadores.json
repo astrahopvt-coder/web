@@ -1552,7 +1552,7 @@
   },
   {
     "username": "ElJadenPeluche",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f7857a90-50af-4c01-8089-ccc909406ca5-profile_image-300x300.jpeg",
+    "avatar": "https://ui-avatars.com/api/?name=ElJadenPeluche&background=random&color=fff",
     "total_donated": 100,
     "bits": 0,
     "subs": {
@@ -1817,6 +1817,17 @@
   {
     "username": "astralbotencia",
     "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png",
+    "total_donated": 100,
+    "bits": 0,
+    "subs": {
+      "meses": 1,
+      "regaladas": 0,
+      "equivalentes": 1
+    }
+  },
+  {
+    "username": "ElKayJeydenPeluche",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/668acdca-917e-4a27-8411-e18db36b786f-profile_image-300x300.jpeg",
     "total_donated": 100,
     "bits": 0,
     "subs": {
