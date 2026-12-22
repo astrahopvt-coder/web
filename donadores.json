@@ -198,6 +198,17 @@
     }
   },
   {
+    "username": "mysteryman5002",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/94822f64-c845-45d9-93b3-f79d2dbd831f-profile_image-300x300.png",
+    "total_donated": 605,
+    "bits": 205,
+    "subs": {
+      "meses": 4,
+      "regaladas": 0,
+      "equivalentes": 4
+    }
+  },
+  {
     "username": "ShizaArt",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2ab99b02-46a4-4d69-a0f9-36e66a1ee012-profile_image-300x300.jpeg",
     "total_donated": 600,
@@ -206,17 +217,6 @@
       "meses": 1,
       "regaladas": 0,
       "equivalentes": 1
-    }
-  },
-  {
-    "username": "mysteryman5002",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/94822f64-c845-45d9-93b3-f79d2dbd831f-profile_image-300x300.png",
-    "total_donated": 545,
-    "bits": 145,
-    "subs": {
-      "meses": 4,
-      "regaladas": 0,
-      "equivalentes": 4
     }
   },
   {
@@ -343,8 +343,8 @@
   {
     "username": "Cynet_StarDragon",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f53322c7-1101-4843-8a0a-4835fdf301c7-profile_image-300x300.jpeg",
-    "total_donated": 356,
-    "bits": 156,
+    "total_donated": 358,
+    "bits": 158,
     "subs": {
       "meses": 2,
       "regaladas": 0,
