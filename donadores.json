@@ -353,7 +353,7 @@
   },
   {
     "username": "fran_lovers",
-    "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/896c7ee9-645f-476e-97fd-86621797d0e0-profile_image-300x300.png",
     "total_donated": 300,
     "bits": 0,
     "subs": {
@@ -1464,7 +1464,7 @@
   },
   {
     "username": "shirowa_vt",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/295e8fda-47da-4b23-8b22-3b2ddabe39f4-profile_image-300x300.jpeg",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2981f7d8-c723-4c98-8664-3ee1ac217800-profile_image-300x300.jpeg",
     "total_donated": 100,
     "bits": 0,
     "subs": {
@@ -1596,7 +1596,7 @@
   },
   {
     "username": "cesar_mt69",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9998bedf-5118-44d1-8921-7fd10b84a47a-profile_image-300x300.png",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d4f32159-a7f9-4320-8e97-1319ed6ba75b-profile_image-300x300.png",
     "total_donated": 100,
     "bits": 0,
     "subs": {
@@ -1893,7 +1893,7 @@
   },
   {
     "username": "diarygabri",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/aa6f96c5-ace8-4325-ada8-138b8b02472d-profile_image-300x300.png",
+    "avatar": "https://ui-avatars.com/api/?name=diarygabri&background=random&color=fff",
     "total_donated": 100,
     "bits": 0,
     "subs": {
@@ -2070,6 +2070,17 @@
   {
     "username": "daxaer_pandi_rec_nori",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/37dee466-0e62-45e9-8ccb-1bae4b83edda-profile_image-300x300.png",
+    "total_donated": 100,
+    "bits": 0,
+    "subs": {
+      "meses": 1,
+      "regaladas": 0,
+      "equivalentes": 1
+    }
+  },
+  {
+    "username": "RyuGabri",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/aa6f96c5-ace8-4325-ada8-138b8b02472d-profile_image-300x300.png",
     "total_donated": 100,
     "bits": 0,
     "subs": {
