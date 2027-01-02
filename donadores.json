@@ -66,17 +66,6 @@
     }
   },
   {
-    "username": "patitas_cristob",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b0c4a8d2-9dce-4954-abd3-7a1be93d9a23-profile_image-300x300.jpeg",
-    "total_donated": 2348,
-    "bits": 1948,
-    "subs": {
-      "meses": 4,
-      "regaladas": 0,
-      "equivalentes": 4
-    }
-  },
-  {
     "username": "coronelj_d",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a79150a3-e0f4-4924-b1e3-5708263fa35a-profile_image-300x300.png",
     "total_donated": 2263,
@@ -96,6 +85,17 @@
       "meses": 1,
       "regaladas": 0,
       "equivalentes": 1
+    }
+  },
+  {
+    "username": "cristobnym_bln_patitas",
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b0c4a8d2-9dce-4954-abd3-7a1be93d9a23-profile_image-300x300.jpeg",
+    "total_donated": 1948,
+    "bits": 1948,
+    "subs": {
+      "meses": 0,
+      "regaladas": 0,
+      "equivalentes": 0
     }
   },
   {
@@ -332,6 +332,17 @@
   {
     "username": "TheRaykizer",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/486f2042-6a7b-415a-8d14-aa9bbef55396-profile_image-300x300.png",
+    "total_donated": 400,
+    "bits": 0,
+    "subs": {
+      "meses": 4,
+      "regaladas": 0,
+      "equivalentes": 4
+    }
+  },
+  {
+    "username": "patitas_cristob",
+    "avatar": "https://ui-avatars.com/api/?name=patitas_cristob&background=random&color=fff",
     "total_donated": 400,
     "bits": 0,
     "subs": {
